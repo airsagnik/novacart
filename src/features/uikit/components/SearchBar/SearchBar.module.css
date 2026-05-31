@@ -1,0 +1,36 @@
+.searchBar
+{
+    border-radius: 16px;
+    border: 1px solid black;
+    height: 40px;
+}
+
+.searchBarHolder
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchIcon
+{
+    transform: translateX(-21px);
+}
+
+@media (max-width : 769px)
+{
+    .searchBar {
+        width:  98vw
+    }
+    .searchIcon
+    {
+        display: none;
+    }
+}
+@media (min-width : 769px)
+{
+    .searchBar {
+        width: 40vw;
+    }
+    
+}

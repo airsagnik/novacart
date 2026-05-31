@@ -1,0 +1,89 @@
+.carouselPlaceHolder
+{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    aspect-ratio: 8;
+    display: flex;
+
+
+}
+
+.leftButton
+{
+   
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex: 0 0 auto;
+
+
+
+}
+
+.rightButton
+{
+    flex: 0 0 auto;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+.imagesHolder
+{
+    flex: 1 1 auto;
+    aspect-ratio: 8;
+    background-color: aliceblue;   
+    display: flex;
+    gap: 4px;
+    overflow-x: scroll;
+    overflow-y: scroll;
+     scrollbar-width: none;
+
+}
+
+.images
+{
+    width: 200px;
+    aspect-ratio: 8;
+    background-color: blue;
+    
+}
+
+@media (max-width: 768px) {
+
+  .carouselPlaceHolder {
+     flex-direction: column;
+    width: 100%;
+    height: auto;        
+    aspect-ratio: auto; 
+  }
+
+  .leftButton,
+  .rightButton {
+    display: none;  
+  }
+
+  .imagesHolder {
+    flex: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+
+    width: 100%;
+    height: auto;         /* 🔥 let content define height */
+    aspect-ratio: auto;  /* 🔥 remove ratio */
+
+    overflow: visible;   /* 🔥 let page scroll */
+    scrollbar-width: none;
+  }
+
+  .images
+  {
+    height: 200px;
+    aspect-ratio: 1;
+  }
+}
+
+

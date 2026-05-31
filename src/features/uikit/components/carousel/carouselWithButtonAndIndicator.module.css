@@ -1,0 +1,100 @@
+.carouselImage
+{
+    width: 100%;
+    aspect-ratio: 5/2;    
+}
+
+.carouselContainer
+{
+    position: relative;
+}
+
+.carouselButtonLayout
+{
+     height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-color: grey;
+    opacity: 0.4;
+    position: absolute;
+    top: 50%;
+    border-bottom-right-radius: 16px;
+    border-top-right-radius: 16px;
+
+}
+
+.leftButton
+{
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: grey;
+    opacity: 0.4;
+    position: absolute;
+    top : 50%;
+    border-bottom-right-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+
+.rightButton
+{
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-color: grey;
+    opacity: 0.4;
+    position: absolute;
+    top: 50%;
+    right: 0px;
+    border-bottom-left-radius: 12px;
+    border-top-left-radius: 12px;
+}
+
+.indicatorHolder
+{
+    display: flex;
+    height: 10px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    position: absolute;
+    bottom: 25px;
+
+}
+
+.indicator
+{
+     display: flex;
+    height: 5px;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    bottom: 25px;
+
+}
+
+@media (max-width : 769px)
+{
+    .leftButton
+    {
+       display: none;
+    }
+    .rightButton
+    {
+        display: none;
+    }
+    .carouselImage
+    {
+        aspect-ratio: 1.2;
+    }
+
+}

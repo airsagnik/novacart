@@ -1,0 +1,65 @@
+.image
+{
+    aspect-ratio: 0.8;
+    height: 300px;
+}
+
+.cardHolder
+{
+    display: flex;
+    flex-direction: column;
+    height: 430px;
+    aspect-ratio: 0.4;
+    background-color: black;
+    border-radius: 12px;
+    color: white;
+}
+
+.favIcon
+{
+    align-items: end;
+    justify-content: end;
+    display: flex;
+}
+
+h3,h4
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+.actualPrice
+{
+    text-decoration: line-through;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.stars
+{
+    --star-size:30px;
+    --star-color: #555;
+    ---star-fill : #ffd700;
+
+    --percent : calc(var(--rating,0)/5 * 100%);
+
+    font-size: var(--star-size);
+    display: inline;
+}
+.stars::before{
+    content: "*****";
+    letter-spacing: 3px;
+
+    background: linear-gradient(
+        90deg,
+        var(---star-fill) var(--percent),
+        var(--star-color) var(--percent),
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow: 0 0 2px rgba(255,255,255,0.3);
+
+}

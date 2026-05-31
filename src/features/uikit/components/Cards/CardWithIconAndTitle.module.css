@@ -1,0 +1,29 @@
+.cardDecoration {
+    width: 200px;
+    aspect-ratio: 8;
+    background-color: #272a52;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0px;
+    margin: 0px;
+    border-radius: 16px;
+    color: white;
+    background: linear-gradient(135deg,#521e6d 5%, #1e2a4a 100%);
+    
+}
+
+@media (max-width: 768px) {
+    .cardDecoration {
+        height: 200px;
+        aspect-ratio: 1;
+        color: white;
+    }
+}
+
+.incondecor
+{
+    height: 100px;
+    width: 100px;
+}

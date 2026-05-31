@@ -1,0 +1,17 @@
+.autocarousalitem
+{
+    display: flex;
+    flex-shrink: 0;
+    flex-grow: 0;
+    flex-basis: auto;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    gap: 8px;
+    
+}
+
+.autoCarousalHolder
+{
+    display: flex;
+    flex-direction: column;
+}

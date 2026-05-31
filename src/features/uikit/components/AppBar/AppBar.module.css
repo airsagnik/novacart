@@ -1,0 +1,89 @@
+.appBar {
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-right: 12px;
+    padding-left: 12px;
+    border-radius: 16px;
+}
+.right
+{
+    display: flex;
+    gap:12px
+}
+.left
+{
+    display: flex;
+    gap: 12px;
+}
+
+.mobileAppBar
+{
+    display: flex;
+    flex-direction: column;
+}
+
+.header
+{
+    gap: 24px;
+    display: flex;
+
+}
+
+.topRow
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.middleRow
+{
+    width: 100%;
+}
+
+.lastRow
+{
+   display: flex;
+   align-items: center;
+   justify-content: start;
+}
+
+.actions
+{
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+
+}
+.searchBarDesktop
+{
+     display: flex;
+   align-items: center;
+   justify-content: center;
+
+}
+.middleRow
+{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+
+@media (max-width : 769px)
+{
+    .logoDesktop, .searchBarDesktop , .actionsDesktop {
+        display: none;
+    }
+}
+
+@media (min-width : 769px)
+{
+    .middleRow,.lastRow,.logoMobile {
+        display: none;
+    }
+}
